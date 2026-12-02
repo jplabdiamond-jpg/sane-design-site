@@ -33,17 +33,19 @@ const shots = [
 
 <!-- ═══ 悩み ═══ -->
 <section class="cream">
-  <div class="wrap">
+  <div class="wrap wrap-narrow">
     <div class="sec-head reveal">
-      <span class="sec-sub">Problem</span>
-      <h2 class="sec-title">こんなお悩み、<span class="mk">ありませんか？</span><small>飲食店オーナーからよくいただくご相談です</small></h2>
+      <span class="sec-sub">Check</span>
+      <h2 class="sec-title">こんなお悩み、<span class="mk">ありませんか？</span><small>飲食店オーナーの方から、こんな声をよくいただきます</small></h2>
     </div>
-    <div class="recommend-grid">
-      <div class="rec-card reveal"><div class="rec-icon orange"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M2 7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7Zm10 2.2a2.8 2.8 0 1 0 0 5.6 2.8 2.8 0 0 0 0-5.6Z"/></svg></div><h4>グルメサイトの<br>掲載料・手数料が重い</h4><p>予約1件ごとの送客手数料や月額掲載料が負担。自社サイトからの予約なら手数料はかかりません。</p></div>
-      <div class="rec-card reveal"><div class="rec-icon blue"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M7 2.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-15a2 2 0 0 0-2-2H7Zm5 15.3a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2Z"/></svg></div><h4>スマホで見づらい・<br>情報が古いまま</h4><p>お客さんの多くはスマホで検索。見づらい・営業時間が古いサイトは、来店前の離脱につながります。</p></div>
-      <div class="rec-card reveal"><div class="rec-icon green"><svg viewBox="0 0 24 24"><path d="M3.4 17.4 14.1 6.6l3.3 3.3L6.7 20.6l-4.1 1 .8-4.2ZM15.5 5.2l1.3-1.3a1.8 1.8 0 0 1 2.6 0l.7.7a1.8 1.8 0 0 1 0 2.6l-1.3 1.3-3.3-3.3Z"/></svg></div><h4>メニューや営業時間を<br>自分で更新できない</h4><p>季節メニューや臨時休業をすぐ反映したい。更新しやすい仕組みでご提供できます。</p></div>
-      <div class="rec-card reveal"><div class="rec-icon pink"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M10.5 3a7.5 7.5 0 1 1-4.3 13.65l-3.95 3.96a1 1 0 0 1-1.42-1.42l3.96-3.95A7.5 7.5 0 0 1 10.5 3Zm0 2.5a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z"/></svg></div><h4>「店名＋地域」で<br>検索しても出てこない</h4><p>お店を探している人に見つけてもらえない。地域検索・Googleマップ対策もまとめて行います。</p></div>
-    </div>
+    <ul class="checksheet reveal">
+      <li><span class="cbox"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>グルメサイトの掲載料や送客手数料が、正直もったいないと感じる</li>
+      <li><span class="cbox"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>スマホで見ると「情報が古い・見づらい」と言われたことがある</li>
+      <li><span class="cbox"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>メニューや営業時間を、自分で手軽に更新できない</li>
+      <li><span class="cbox"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>「店名＋エリア」で検索しても、自分の店が出てこない</li>
+      <li><span class="cbox"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>SNSは頑張っているのに、予約や来店につながっている実感がない</li>
+    </ul>
+    <p class="check-lead reveal">ひとつでも当てはまったら、<strong>ホームページで解決できます。</strong></p>
   </div>
 </section>
 
@@ -190,17 +192,14 @@ section{padding:84px 0;position:relative}
 .spec-item .big .num{font-family:"Inter";font-size:1.25em;color:var(--orange);font-weight:800}
 .spec-item .lbl{font-size:11px;color:var(--sub);margin-top:4px}
 
-/* recommend cards */
-.recommend-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.rec-card{background:#fff;border-radius:20px;padding:32px 22px;text-align:center;box-shadow:var(--shadow)}
-.rec-icon{width:58px;height:58px;border-radius:15px;display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
-.rec-icon svg{width:28px;height:28px;fill:currentColor}
-.rec-icon.orange{background:#FBF0E3;color:#D9802F}
-.rec-icon.blue{background:#E9F3FB;color:#2E90C4}
-.rec-icon.green{background:#EBF4E5;color:#5E9B45}
-.rec-icon.pink{background:#FBEEF0;color:#C9697A}
-.rec-card h4{font-size:16px;font-weight:900;margin-bottom:8px;line-height:1.5}
-.rec-card p{font-size:13px;color:var(--sub);line-height:1.7}
+/* お悩みチェックシート */
+.checksheet{list-style:none;margin:0;padding:6px 38px;background:#fff;border-radius:22px;box-shadow:var(--shadow)}
+.checksheet li{display:flex;align-items:center;gap:18px;padding:22px 2px;border-bottom:1px dashed #EADFC6;font-size:16.5px;font-weight:700;color:var(--text);line-height:1.6}
+.checksheet li:last-child{border-bottom:none}
+.cbox{flex-shrink:0;width:30px;height:30px;border-radius:9px;background:var(--orange);box-shadow:0 2px 0 var(--orange-dark);display:flex;align-items:center;justify-content:center}
+.cbox svg{width:17px;height:17px;fill:none;stroke:#fff;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+.check-lead{text-align:center;font-size:19px;font-weight:800;margin-top:30px;color:var(--text)}
+.check-lead strong{color:var(--primary-dark);background:linear-gradient(transparent 62%,#FFE08A 62%);padding:0 3px}
 
 /* detail cards */
 .detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;max-width:900px;margin:0 auto}
@@ -259,7 +258,9 @@ section{padding:84px 0;position:relative}
   .spec-strip{grid-template-columns:repeat(2,1fr)}
   .spec-item:nth-child(3){border-left:none;border-top:2px dashed #E7ECF2}
   .spec-item:nth-child(4){border-top:2px dashed #E7ECF2}
-  .recommend-grid{grid-template-columns:1fr 1fr}
+  .checksheet{padding:4px 22px}
+  .checksheet li{font-size:15px;gap:14px;padding:18px 2px}
+  .check-lead{font-size:16.5px}
   .detail-grid{grid-template-columns:1fr}
   .price-banner{padding:28px 22px}
   .price-banner-cta{width:100%}
@@ -267,7 +268,7 @@ section{padding:84px 0;position:relative}
   .cta-btns{flex-direction:column;align-items:center}
   .cta-btns .btn{width:100%;max-width:320px;justify-content:center}
 }
-@media(max-width:480px){ .recommend-grid{grid-template-columns:1fr} .spec-strip{grid-template-columns:1fr} .spec-item+.spec-item{border-left:none;border-top:2px dashed #E7ECF2} }
+@media(max-width:480px){ .spec-strip{grid-template-columns:1fr} .spec-item+.spec-item{border-left:none;border-top:2px dashed #E7ECF2} }
 </style>
 
 <script>
