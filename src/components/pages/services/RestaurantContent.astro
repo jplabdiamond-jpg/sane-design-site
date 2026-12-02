@@ -39,10 +39,10 @@ const shots = [
       <h2 class="sec-title">こんなお悩み、<span class="mk">ありませんか？</span><small>飲食店オーナーからよくいただくご相談です</small></h2>
     </div>
     <div class="recommend-grid">
-      <div class="rec-card reveal"><div class="rec-icon orange">💸</div><h4>グルメサイトの<br>掲載料・手数料が重い</h4><p>予約1件ごとの送客手数料や月額掲載料が負担。自社サイトからの予約なら手数料はかかりません。</p></div>
-      <div class="rec-card reveal"><div class="rec-icon blue">📱</div><h4>スマホで見づらい・<br>情報が古いまま</h4><p>お客さんの多くはスマホで検索。見づらい・営業時間が古いサイトは、来店前の離脱につながります。</p></div>
-      <div class="rec-card reveal"><div class="rec-icon green">✏️</div><h4>メニューや営業時間を<br>自分で更新できない</h4><p>季節メニューや臨時休業をすぐ反映したい。更新しやすい仕組みでご提供できます。</p></div>
-      <div class="rec-card reveal"><div class="rec-icon pink">🔍</div><h4>「店名＋地域」で<br>検索しても出てこない</h4><p>お店を探している人に見つけてもらえない。地域検索・Googleマップ対策もまとめて行います。</p></div>
+      <div class="rec-card reveal"><div class="rec-icon orange"><svg viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M9.5 9.6l2.5 2.8 2.5-2.8"/><path d="M9.8 13.1h4.4"/><path d="M9.8 14.7h4.4"/><path d="M12 12.4V16"/></svg></div><h4>グルメサイトの<br>掲載料・手数料が重い</h4><p>予約1件ごとの送客手数料や月額掲載料が負担。自社サイトからの予約なら手数料はかかりません。</p></div>
+      <div class="rec-card reveal"><div class="rec-icon blue"><svg viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.4"/><path d="M10.5 18.3h3"/></svg></div><h4>スマホで見づらい・<br>情報が古いまま</h4><p>お客さんの多くはスマホで検索。見づらい・営業時間が古いサイトは、来店前の離脱につながります。</p></div>
+      <div class="rec-card reveal"><div class="rec-icon green"><svg viewBox="0 0 24 24"><path d="M4 20.3h4L19.2 9.1a1.9 1.9 0 0 0-2.7-2.7L5.3 17.6 4 20.3z"/><path d="M14.4 7l2.7 2.7"/></svg></div><h4>メニューや営業時間を<br>自分で更新できない</h4><p>季節メニューや臨時休業をすぐ反映したい。更新しやすい仕組みでご提供できます。</p></div>
+      <div class="rec-card reveal"><div class="rec-icon pink"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-4.2-4.2"/></svg></div><h4>「店名＋地域」で<br>検索しても出てこない</h4><p>お店を探している人に見つけてもらえない。地域検索・Googleマップ対策もまとめて行います。</p></div>
     </div>
   </div>
 </section>
@@ -193,8 +193,12 @@ section{padding:84px 0;position:relative}
 /* recommend cards */
 .recommend-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .rec-card{background:#fff;border-radius:20px;padding:32px 22px;text-align:center;box-shadow:var(--shadow)}
-.rec-icon{width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;font-size:28px}
-.rec-icon.blue{background:#EAF7FE}.rec-icon.orange{background:#FFF0DB}.rec-icon.green{background:#E9F7E4}.rec-icon.pink{background:#FFEFF0}
+.rec-icon{width:58px;height:58px;border-radius:15px;display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
+.rec-icon svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.rec-icon.orange{background:#FBF0E3;color:#D9802F}
+.rec-icon.blue{background:#E9F3FB;color:#2E90C4}
+.rec-icon.green{background:#EBF4E5;color:#5E9B45}
+.rec-icon.pink{background:#FBEEF0;color:#C9697A}
 .rec-card h4{font-size:16px;font-weight:900;margin-bottom:8px;line-height:1.5}
 .rec-card p{font-size:13px;color:var(--sub);line-height:1.7}
 
