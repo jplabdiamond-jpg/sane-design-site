@@ -135,11 +135,14 @@ h1,h2,h3,h4{font-family:"Noto Sans JP",sans-serif}
 .btn{display:inline-flex;align-items:center;gap:10px;font-family:"Noto Sans JP";font-weight:700;border-radius:999px;padding:16px 34px;font-size:16px;transition:.12s;cursor:pointer;border:none;position:relative;text-decoration:none;box-sizing:border-box}
 .btn svg{width:18px;height:18px;stroke-width:3}
 .btn-primary{background:var(--orange);color:#fff!important;box-shadow:0 5px 0 var(--orange-dark)}
-.btn-primary:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--orange-dark)}
+.btn-primary:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--orange-dark);background:var(--orange)!important;color:#fff!important}
+.btn-primary::after{display:none!important}
 .btn-ghost{background:#fff;color:var(--primary-dark)!important;box-shadow:0 5px 0 #CDEBFA;border:2px solid #CDEBFA}
-.btn-ghost:hover{transform:translateY(2px);box-shadow:0 3px 0 #CDEBFA}
+.btn-ghost:hover{transform:translateY(2px);box-shadow:0 3px 0 #CDEBFA;background:#fff!important;color:var(--primary-dark)!important}
+.btn-ghost::after{display:none!important}
 .btn-white{background:#fff;color:var(--text)!important;box-shadow:0 5px 0 #ddd;border:2px solid #eee}
-.btn-white:hover{transform:translateY(2px);box-shadow:0 3px 0 #ddd}
+.btn-white:hover{transform:translateY(2px);box-shadow:0 3px 0 #ddd;background:#fff!important;color:var(--text)!important}
+.btn-white::after{display:none!important}
 
 /* section base */
 section{padding:84px 0;position:relative}
