@@ -84,4 +84,4 @@ ECサイト全体で写真のスタイルを統一することが、ショップ
 
 **関連記事:**
 - [ECプラットフォーム比較｜Shopify・BASE・STORES、どれを選ぶ？](/blog/213-product-photo-guide/../212-ec-platform-comparison)
-- [色彩心理学をWebデザインに活かす方法](/blog/295-color-psychology-web/)
+- [色彩心理学をWebデザインに活かす方法](/blog/115-color-psychology-web/)

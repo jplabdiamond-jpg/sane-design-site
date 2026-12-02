@@ -1,1 +1,9 @@
 https://sane-design-site.pages.dev/* https://sane-design.net/:splat 301!
+
+# カニバリ統合（重複記事を正規記事へ301） 2026-12-02
+/blog/273-lp-vs-hp-difference/ /blog/05-lp-vs-hp-difference/ 301
+/blog/273-lp-vs-hp-difference /blog/05-lp-vs-hp-difference/ 301
+/blog/114-local-seo-strategy/ /blog/34-local-seo-strategy/ 301
+/blog/114-local-seo-strategy /blog/34-local-seo-strategy/ 301
+/blog/295-color-psychology-web/ /blog/115-color-psychology-web/ 301
+/blog/295-color-psychology-web /blog/115-color-psychology-web/ 301

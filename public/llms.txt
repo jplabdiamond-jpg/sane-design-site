@@ -90,8 +90,7 @@ A. オンライン決済に対応しています。詳細はお問い合わせ�
 
 ### SEO・集客
 - SEO対策とは？初心者にもわかる基本のキ: https://sane-design.net/blog/32-seo-basics/
-- ローカルSEOとは？地域密着ビジネスが検索上位を取る方法: https://sane-design.net/blog/114-local-seo-strategy/
-- 「地域名＋サービス名」で検索1位を取るSEO戦略: https://sane-design.net/blog/34-local-seo-strategy/
+- ローカルSEO・「地域名＋サービス名」で検索1位を取る方法: https://sane-design.net/blog/34-local-seo-strategy/
 - Googleビジネスプロフィール活用術: https://sane-design.net/blog/37-google-business-profile/
 - Googleクチコミを増やす方法: https://sane-design.net/blog/107-google-reviews-guide/
 - キーワード選定の基本: https://sane-design.net/blog/40-keyword-selection/
