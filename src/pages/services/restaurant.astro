@@ -1,0 +1,43 @@
+---
+import RenewalLayout from '../../layouts/RenewalLayout.astro';
+import RestaurantContent from '../../components/pages/services/RestaurantContent.astro';
+import { SITE_URL } from '../../consts';
+
+const serviceJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  serviceType: '飲食店のホームページ制作',
+  name: '飲食店のホームページ制作（Web Design for Restaurants）',
+  description:
+    '飲食店・レストラン・カフェ向けのホームページ制作サービス。予約・来店につながる集客サイトを最速3日・30,000円〜で制作します。メニュー・予約導線・アクセス・スマホ最適化まで対応。',
+  provider: { '@id': `${SITE_URL}/#organization` },
+  areaServed: { '@type': 'Country', name: 'Japan' },
+  audience: { '@type': 'BusinessAudience', name: '飲食店・レストラン・カフェ' },
+  url: `${SITE_URL}/services/restaurant/`,
+  offers: {
+    '@type': 'Offer',
+    price: '30000',
+    priceCurrency: 'JPY',
+    description: '飲食店向けホームページ制作 / 30,000円〜',
+  },
+};
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    { '@type': 'Question', name: '写真がプロ並みでなくても依頼できますか？', acceptedAnswer: { '@type': 'Answer', text: 'はい、スマホで撮った写真でも大丈夫です。明るさや色味の補正はこちらで調整でき、撮り方のコツもお伝えします。メニュー写真の見せ方も含めてご提案します。' } },
+    { '@type': 'Question', name: 'ネット予約システムは入れられますか？', acceptedAnswer: { '@type': 'Answer', text: '電話・予約フォームに加え、既にお使いの外部予約サービスへのリンク設置や予約ボタンの設置に対応できます。独自の予約機能が必要な場合もご相談ください。' } },
+    { '@type': 'Question', name: 'メニューや営業時間を自分で更新できますか？', acceptedAnswer: { '@type': 'Answer', text: '更新しやすい形でご提供します。ご自身での更新も、月額5,000円〜の保守・更新代行プランでお任せいただくことも可能です。' } },
+    { '@type': 'Question', name: 'グルメサイトがあれば自社サイトは不要では？', acceptedAnswer: { '@type': 'Answer', text: 'グルメサイトは集客の入口として有効ですが、掲載料・送客手数料がかかります。自社サイトがあれば手数料のかからない予約導線を持て、お店の世界観もそのまま伝えられます。両方を使い分けるのがおすすめです。' } },
+  ],
+};
+---
+
+<RenewalLayout
+  title="飲食店のホームページ制作｜予約につながる集客サイトを最速3日・30,000円〜 | Sane Design"
+  description="飲食店・カフェのホームページ制作なら Sane Design。グルメサイト頼みを卒業し、予約・来店につながる集客サイトを最速3日・30,000円〜で制作。メニュー・予約導線・アクセス・スマホ最適化まで対応します。"
+  jsonLd={[serviceJsonLd, faqJsonLd]}
+>
+  <RestaurantContent />
+</RenewalLayout>
