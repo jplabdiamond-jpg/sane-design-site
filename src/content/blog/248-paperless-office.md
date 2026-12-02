@@ -70,7 +70,7 @@ faq:
 
 ### ステップ3：クラウドストレージで管理する
 
-スキャンした書類は、クラウドストレージに保存して管理します。Google Drive、Dropbox、OneDriveなどが代表的なサービスです。[Google Workspaceで業務を効率化する方法](/blog/245-google-workspace-business)でご紹介したように、Google Driveなら15GBまで無料で使えます。
+スキャンした書類は、クラウドストレージに保存して管理します。Google Drive、Dropbox、OneDriveなどが代表的なサービスです。[Google Workspaceで業務を効率化する方法](/blog/244-google-workspace-business/)でご紹介したように、Google Driveなら15GBまで無料で使えます。
 
 フォルダ構成は「年度 → 部門 → 書類種別」のようにルールを決めておくと、後から探しやすくなります。ファイル名にも日付や取引先名を含めるルールを統一しましょう。
 

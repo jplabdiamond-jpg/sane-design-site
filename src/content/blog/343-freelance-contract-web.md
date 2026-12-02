@@ -42,7 +42,7 @@ heroImage: '/assets/blog/342_freelance_contract_protection.webp'
 
 ### 5. 著作権・知的財産権の帰属
 
-納品物の著作権がどちらに帰属するかを明記します。Web制作の場合、一般的には**報酬全額の支払い完了後にクライアントに著作権が移転する**と定めるケースが多いです。著作権の基本については[Webサイトの著作権入門の記事](/blog/231-copyright-web)も参考にしてください。
+納品物の著作権がどちらに帰属するかを明記します。Web制作の場合、一般的には**報酬全額の支払い完了後にクライアントに著作権が移転する**と定めるケースが多いです。著作権の基本については[Webサイトの著作権入門の記事](/blog/231-copyright-web/)も参考にしてください。
 
 ### 6. 秘密保持条項
 
@@ -78,7 +78,7 @@ heroImage: '/assets/blog/342_freelance_contract_protection.webp'
 - **freeeサイン**：freeeユーザーなら連携がスムーズ
 - **Adobe Acrobat Sign**：グローバル対応が必要な場合に
 
-電子契約の導入方法については[電子契約の記事](/blog/251-digital-signature)で詳しく解説しています。
+電子契約の導入方法については[電子契約の記事](/blog/251-digital-signature/)で詳しく解説しています。
 
 ## 契約トラブルが発生してしまったら
 

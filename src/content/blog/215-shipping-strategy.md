@@ -99,5 +99,5 @@ ECサイトを運営していると、必ず直面するのが「送料をどう
 ECサイトの送料設定や価格戦略についてお悩みの方は、[Sane Design](https://sane-design.net/contact)にお気軽にご相談ください。売上データに基づいた最適な送料戦略をご提案いたします。
 
 **関連記事:**
-- [売れる商品説明文の書き方｜購買意欲を高めるコピーライティング](/blog/214-product-description-writing)
-- [カゴ落ちメールの効果と作り方｜ECの売上を取り戻す方法](/blog/208-abandoned-cart-email)
+- [売れる商品説明文の書き方｜購買意欲を高めるコピーライティング](/blog/214-product-description-writing/)
+- [カゴ落ちメールの効果と作り方｜ECの売上を取り戻す方法](/blog/208-abandoned-cart-email/)
