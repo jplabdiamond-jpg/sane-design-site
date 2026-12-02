@@ -1,6 +1,6 @@
 ---
-title: 'Google Search Consoleの始め方と見るべきポイント'
-description: '無料ツール「Google Search Console」の登録方法と、初心者が見るべき重要なデータポイントを解説します。'
+title: 'Google Search Consoleの始め方｜登録と初期設定を初心者向けに解説'
+description: '無料ツール「Google Search Console」の登録方法と初期設定の手順を、初心者向けにわかりやすく解説します。'
 pubDate: '2026-08-18'
 heroImage: '/assets/blog/42_Search_Console.webp'
 tags:
@@ -22,7 +22,7 @@ faq:
 
 でも、このツールを使いこなせるようになると、自分のホームページが**Google検索でどう表示されているか**が丸わかりになります。しかも完全無料です。
 
-この記事では、Google Search Consoleの始め方と、初心者が見るべきポイントをわかりやすく解説します。
+この記事では、Google Search Consoleの始め方と、初心者が見るべきポイントをわかりやすく解説します。登録のあとで検索パフォーマンスのデータをもっと詳しく読み解きたい方は、[Googleサーチコンソールの使い方入門](/blog/320-search-console-basics/)もあわせてご覧ください。
 
 ## この記事でわかること
 

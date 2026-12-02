@@ -1,6 +1,6 @@
 ---
 title: '商品紹介動画の作り方｜売れる動画に必要な3つの要素'
-description: '商品の魅力を最大限に伝える動画制作のポイントとテクニックを解説します。'
+description: '商品紹介動画の作り方を、売れる動画に必要な3つの要素と、スマホでできる撮影・編集のコツまで具体的に解説します。'
 pubDate: '2026-09-14'
 heroImage: '/assets/blog/130_product_video_three_elements.webp'
 tags:

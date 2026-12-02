@@ -1,6 +1,6 @@
 ---
 title: "Instagramショッピング機能の使い方｜SNSから直接販売する方法"
-description: "Instagramのショッピング機能を活用して、投稿から直接購入につなげる設定方法を解説します。"
+description: "Instagramショッピング機能の使い方を、ビジネスアカウントの設定から商品タグの付け方、売上を伸ばす活用術まで初心者向けに解説します。"
 pubDate: "2026-10-18"
 category: "ECサイト・ネットショップ運営"
 tags: ["Instagram", "ショッピング", "EC", "SNS販売"]
