@@ -33,18 +33,29 @@ const shots = [
 
 <!-- ═══ 悩み ═══ -->
 <section class="cream">
-  <div class="wrap wrap-narrow">
+  <div class="wrap">
     <div class="sec-head reveal">
       <span class="sec-sub">Check</span>
       <h2 class="sec-title">こんなお悩み、<span class="mk">ありませんか？</span><small>飲食店オーナーの方から、こんな声をよくいただきます</small></h2>
     </div>
-    <ul class="checksheet reveal">
-      <li><span class="cbox"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>グルメサイトの掲載料や送客手数料が、正直もったいないと感じる</li>
-      <li><span class="cbox"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>スマホで見ると「情報が古い・見づらい」と言われたことがある</li>
-      <li><span class="cbox"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>メニューや営業時間を、自分で手軽に更新できない</li>
-      <li><span class="cbox"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>「店名＋エリア」で検索しても、自分の店が出てこない</li>
-      <li><span class="cbox"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>SNSは頑張っているのに、予約や来店につながっている実感がない</li>
-    </ul>
+    <div class="worry-grid">
+      <div class="worry-card reveal">
+        <div class="worry-img"><span class="worry-no">01</span><img src="/assets/services/restaurant/worry/worry_01.webp" alt="グルメサイトの手数料に悩む飲食店オーナー" loading="lazy" width="800" height="600" /></div>
+        <div class="worry-body"><h3>グルメサイトの手数料が重い</h3><p>掲載料や送客手数料が、毎月の利益を静かに削っている。</p></div>
+      </div>
+      <div class="worry-card reveal">
+        <div class="worry-img"><span class="worry-no">02</span><img src="/assets/services/restaurant/worry/worry_02.webp" alt="スマホで見ると古く見づらいサイト" loading="lazy" width="800" height="600" /></div>
+        <div class="worry-body"><h3>スマホで見ると古い・見づらい</h3><p>せっかく見てもらえても、魅力が伝わる前に離脱されてしまう。</p></div>
+      </div>
+      <div class="worry-card reveal">
+        <div class="worry-img"><span class="worry-no">03</span><img src="/assets/services/restaurant/worry/worry_03.webp" alt="自分でサイトを更新できず困るオーナー" loading="lazy" width="800" height="600" /></div>
+        <div class="worry-body"><h3>自分で更新できない</h3><p>メニューや営業時間を変えるたび、依頼に時間もコストもかかる。</p></div>
+      </div>
+      <div class="worry-card reveal">
+        <div class="worry-img"><span class="worry-no">04</span><img src="/assets/services/restaurant/worry/worry_04.webp" alt="店名で検索しても出てこない" loading="lazy" width="800" height="600" /></div>
+        <div class="worry-body"><h3>店名で検索しても出てこない</h3><p>来たいと思ったお客様に、肝心のお店を見つけてもらえていない。</p></div>
+      </div>
+    </div>
     <p class="check-lead reveal">ひとつでも当てはまったら、<strong>ホームページで解決できます。</strong></p>
   </div>
 </section>
@@ -193,12 +204,19 @@ section{padding:84px 0;position:relative}
 .spec-item .lbl{font-size:11px;color:var(--sub);margin-top:4px}
 
 /* お悩みチェックシート */
-.checksheet{list-style:none;margin:0;padding:6px 38px;background:#fff;border-radius:22px;box-shadow:var(--shadow)}
-.checksheet li{display:flex;align-items:center;gap:18px;padding:22px 2px;border-bottom:1px dashed #EADFC6;font-size:16.5px;font-weight:700;color:var(--text);line-height:1.6}
-.checksheet li:last-child{border-bottom:none}
-.cbox{flex-shrink:0;width:30px;height:30px;border-radius:9px;background:var(--orange);box-shadow:0 2px 0 var(--orange-dark);display:flex;align-items:center;justify-content:center}
-.cbox svg{width:17px;height:17px;fill:none;stroke:#fff;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
-.check-lead{text-align:center;font-size:19px;font-weight:800;margin-top:30px;color:var(--text)}
+.worry-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.worry-card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s}
+.worry-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(31,42,58,.14)}
+.worry-img{position:relative;aspect-ratio:4/3;overflow:hidden}
+.worry-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.worry-card:hover .worry-img img{transform:scale(1.05)}
+.worry-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.28));pointer-events:none}
+.worry-no{position:absolute;top:12px;left:12px;z-index:2;font-family:var(--font-en,inherit);font-size:13px;font-weight:800;letter-spacing:.05em;color:#fff;background:var(--orange);box-shadow:0 2px 0 var(--orange-dark);width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.worry-body{padding:20px 20px 24px}
+.worry-body h3{font-size:16.5px;font-weight:800;color:var(--text);margin:0 0 9px;line-height:1.45;padding-left:13px;position:relative}
+.worry-body h3::before{content:"";position:absolute;left:0;top:4px;bottom:4px;width:4px;border-radius:3px;background:var(--orange)}
+.worry-body p{font-size:13.5px;color:var(--muted,#5c6672);line-height:1.8;margin:0}
+.check-lead{text-align:center;font-size:19px;font-weight:800;margin-top:34px;color:var(--text)}
 .check-lead strong{color:var(--primary-dark);background:linear-gradient(transparent 62%,#FFE08A 62%);padding:0 3px}
 
 /* detail cards */
@@ -249,7 +267,7 @@ section{padding:84px 0;position:relative}
 .reveal{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.19,1,.22,1),transform .9s cubic-bezier(.19,1,.22,1)}
 .reveal.visible{opacity:1;transform:translateY(0)}
 
-@media(max-width:1024px){ .shot-grid{grid-template-columns:repeat(4,1fr)} }
+@media(max-width:1024px){ .shot-grid{grid-template-columns:repeat(4,1fr)} .worry-grid{grid-template-columns:repeat(2,1fr)} }
 @media(max-width:768px){
   section{padding:60px 0}
   .pc-only{display:none}
@@ -258,8 +276,10 @@ section{padding:84px 0;position:relative}
   .spec-strip{grid-template-columns:repeat(2,1fr)}
   .spec-item:nth-child(3){border-left:none;border-top:2px dashed #E7ECF2}
   .spec-item:nth-child(4){border-top:2px dashed #E7ECF2}
-  .checksheet{padding:4px 22px}
-  .checksheet li{font-size:15px;gap:14px;padding:18px 2px}
+  .worry-grid{grid-template-columns:repeat(2,1fr);gap:14px}
+  .worry-body{padding:16px 15px 18px}
+  .worry-body h3{font-size:15px}
+  .worry-body p{font-size:12.5px;line-height:1.7}
   .check-lead{font-size:16.5px}
   .detail-grid{grid-template-columns:1fr}
   .price-banner{padding:28px 22px}
