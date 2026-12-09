@@ -4,7 +4,7 @@ description: "ORM（オンライン評判管理）の基本と、ネット上の
 pubDate: "2026-11-30"
 category: "口コミ・レビュー・評判管理（ORM）"
 tags: ["ORM", "オンライン評判管理", "ネット評判", "戦略"]
-heroImage: '/assets/blog/352_ugc_marketing.webp'
+heroImage: ''
 ---
 
 ## ORM（オンライン評判管理）とは？
