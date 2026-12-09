@@ -4,7 +4,7 @@ description: "やらせ口コミ・サクラレビューのリスクと、Google
 pubDate: "2026-11-30"
 category: "口コミ・レビュー・評判管理（ORM）"
 tags: ["やらせ口コミ", "サクラ", "Googleペナルティ", "リスク"]
-heroImage: '/assets/blog/350_embedding_google_reviews_website.webp'
+heroImage: ''
 ---
 
 ## やらせ口コミ・サクラレビューとは？なぜ問題になるのか
