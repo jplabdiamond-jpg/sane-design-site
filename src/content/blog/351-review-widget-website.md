@@ -4,7 +4,7 @@ description: "Googleレビューをホームページに埋め込む方法と、
 pubDate: "2026-11-30"
 category: "口コミ・レビュー・評判管理（ORM）"
 tags: ["口コミ表示", "ホームページ", "埋め込み", "ウィジェット"]
-heroImage: '/assets/blog/351_orm_online_reputation_management.webp'
+heroImage: ''
 ---
 
 ## なぜ口コミをホームページに表示すべきなのか？
