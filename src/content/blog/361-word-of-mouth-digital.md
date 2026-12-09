@@ -4,7 +4,7 @@ description: "口コミがデジタル時代に最強の集客手段である理
 pubDate: "2026-12-03"
 category: "口コミ・レビュー・評判管理（ORM）"
 tags: ["口コミ", "デジタル時代", "集客", "戦略"]
-heroImage: ''
+heroImage: '/assets/blog/360_word_of_mouth_strategy.webp'
 ---
 
 ## なぜ今、口コミが最強の集客手段なのか
