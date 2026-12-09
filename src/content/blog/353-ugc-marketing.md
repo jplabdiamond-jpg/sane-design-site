@@ -4,7 +4,7 @@ description: "UGC（ユーザー生成コンテンツ）マーケティングの
 pubDate: "2026-12-01"
 category: "口コミ・レビュー・評判管理（ORM）"
 tags: ["UGC", "ユーザー生成コンテンツ", "マーケティング", "集客"]
-heroImage: ''
+heroImage: '/assets/blog/352_ugc_customer_posts_marketing.webp'
 ---
 
 ## UGC（ユーザー生成コンテンツ）とは？なぜ今注目されているのか
