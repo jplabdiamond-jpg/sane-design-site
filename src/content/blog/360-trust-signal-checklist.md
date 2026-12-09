@@ -4,7 +4,7 @@ description: "初めての訪問者を安心させるWebサイトの信頼性チ
 pubDate: "2026-12-03"
 category: "口コミ・レビュー・評判管理（ORM）"
 tags: ["信頼性", "チェックリスト", "Webサイト", "初訪問者"]
-heroImage: ''
+heroImage: '/assets/blog/359_website_trust_checklist.webp'
 ---
 
 ## 初めてのお客様がWebサイトで感じる「不安」を解消しよう
