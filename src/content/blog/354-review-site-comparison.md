@@ -4,7 +4,7 @@ description: "食べログ・ホットペッパー・エキテンなど口コミ
 pubDate: "2026-12-01"
 category: "口コミ・レビュー・評判管理（ORM）"
 tags: ["口コミサイト", "食べログ", "ホットペッパー", "比較"]
-heroImage: ''
+heroImage: '/assets/blog/353_review_sites_comparison.webp'
 ---
 
 ## 口コミサイトはビジネスの集客に欠かせない存在
