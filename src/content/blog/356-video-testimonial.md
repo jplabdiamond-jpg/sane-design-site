@@ -4,7 +4,7 @@ description: "テキストより説得力がある動画レビュー・動画テ
 pubDate: "2026-12-02"
 category: "口コミ・レビュー・評判管理（ORM）"
 tags: ["動画レビュー", "お客様の声", "テスティモニアル", "説得力"]
-heroImage: ''
+heroImage: '/assets/blog/355_video_customer_testimonials.webp'
 ---
 
 ## 動画テスティモニアルとは？テキストレビューとの違い
