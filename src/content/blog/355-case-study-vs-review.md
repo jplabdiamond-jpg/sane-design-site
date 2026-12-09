@@ -4,7 +4,7 @@ description: "「導入事例」と「お客様の声」の違いと、信頼度
 pubDate: "2026-12-01"
 category: "口コミ・レビュー・評判管理（ORM）"
 tags: ["導入事例", "お客様の声", "違い", "信頼"]
-heroImage: ''
+heroImage: '/assets/blog/354_case_study_customer_voice.webp'
 ---
 
 ## 「導入事例」と「お客様の声」、何が違う？
