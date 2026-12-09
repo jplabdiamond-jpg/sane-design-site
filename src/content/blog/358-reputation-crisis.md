@@ -4,7 +4,7 @@ description: "ネット炎上や風評被害が起きた場合の中小企業向
 pubDate: "2026-12-02"
 category: "口コミ・レビュー・評判管理（ORM）"
 tags: ["ネット炎上", "風評被害", "危機対応", "中小企業"]
-heroImage: ''
+heroImage: '/assets/blog/357_online_backlash_reputation_crisis.webp'
 ---
 
 ## ネット炎上・風評被害は他人事ではない
