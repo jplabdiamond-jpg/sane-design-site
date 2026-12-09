@@ -4,7 +4,7 @@ description: "AIを使って口コミやレビューを分析し、サービス�
 pubDate: "2026-12-02"
 category: "口コミ・レビュー・評判管理（ORM）"
 tags: ["口コミ分析", "AI", "レビュー", "サービス改善"]
-heroImage: ''
+heroImage: '/assets/blog/356_ai_review_analysis_tool.webp'
 ---
 
 ## 口コミ分析とは？なぜ今、AIで分析する必要があるのか
