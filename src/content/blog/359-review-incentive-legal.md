@@ -4,7 +4,7 @@ description: "口コミにインセンティブを付けることの法的リス
 pubDate: "2026-12-03"
 category: "口コミ・レビュー・評判管理（ORM）"
 tags: ["口コミインセンティブ", "景品表示法", "Google", "ガイドライン"]
-heroImage: ''
+heroImage: '/assets/blog/358_review_incentives_guidelines.webp'
 ---
 
 ## 口コミにインセンティブを付けることは問題あり？なし？
