@@ -593,9 +593,9 @@ const PRICE_IDS = {
       subItems.forEach(([k,i]) => {
         const q = qtyOf(k);
         const nm = i.label + (q > 1 ? ' ×' + q : '');
-        html += '<div class="sum-row"><span class="sum-name">' + nm + '</span><span class="sum-price">¥' + (i.price * q).toLocaleString() + '/月</span></div>';
+        html += '<div class="sum-row"><span class="sum-name">' + nm + '</span><span class="sum-price">¥' + (i.price * q).toLocaleString() + '\u002F月</span></div>';
       });
-      html += '<div class="sum-total"><span>月額合計</span><span class="sum-price">¥' + subTotal.toLocaleString() + '/月</span></div></div>';
+      html += '<div class="sum-total"><span>月額合計</span><span class="sum-price">¥' + subTotal.toLocaleString() + '\u002F月</span></div></div>';
     }
     document.getElementById('order-summary').innerHTML = html;
     const warn = document.getElementById('payment-warning');

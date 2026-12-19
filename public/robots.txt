@@ -4,6 +4,8 @@ Allow: /
 # AI検索エンジン・AIクローラーを明示的に許可
 User-agent: Googlebot
 Allow: /
+# 決済APIのエンドポイント（POST専用・ページではない）
+Disallow: /api/
 
 User-agent: Bingbot
 Allow: /
@@ -36,6 +38,7 @@ Allow: /
 User-agent: *
 Disallow: /admin/
 Disallow: /payment/success/
+Disallow: /api/
 
 Sitemap: https://sane-design.net/sitemap-index.xml
 

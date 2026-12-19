@@ -62,6 +62,26 @@ const ctaImages = [
 const ctaImage = ctaImages[index % 3];
 const isWoman = ctaImage.includes('reason01_woman');
 
+// 記事直後のサービス導線: 記事テーマ（タイトル＋タグ）から最も近いサービスページへ案内
+const topicText = [post.data.title, ...(post.data.tags ?? [])].join(' ');
+const serviceCta = /飲食|レストラン|カフェ|居酒屋/.test(topicText)
+  ? {
+      href: '/services/restaurant/',
+      label: '飲食店のホームページ制作を見る',
+      text: '予約や来店につながる飲食店のホームページを、最速3日・30,000円〜で制作しています。メニュー・マップ・予約導線まで、まとめてご相談いただけます。',
+    }
+  : /SEO|MEO|検索|サーチコンソール|Search Console|アクセス解析|GA4|Google|ブログ|キーワード|インデックス|被リンク/i.test(topicText)
+  ? {
+      href: '/services/seo/',
+      label: 'SEO対策サービスを見る',
+      text: '検索からの集客を伸ばすための内部SEOの見直しや記事の追加公開を、15,000円〜でお手伝いしています。記事で紹介した施策をどこから始めるかもご相談ください。',
+    }
+  : {
+      href: '/services/web-design/',
+      label: 'ホームページ制作を見る',
+      text: '集客まで考えたホームページやLPを、最速3日・30,000円〜で制作しています。記事で紹介した施策をサイトに組み込みたい場合もご相談ください。',
+    };
+
 const pubISO = post.data.pubDate.toISOString();
 const modISO = (post.data.updatedDate ?? post.data.pubDate).toISOString();
 
@@ -112,7 +132,7 @@ const blogJsonLd = faqJsonLd ? [articleJsonLd, faqJsonLd] : articleJsonLd;
 ---
 
 <RenewalLayout
-  title={`${post.data.title} | Sane Design Journal`}
+  title={`${post.data.title} | Sane Design`}
   description={post.data.description}
   image={post.data.heroImage || '/og-image.png'}
   ogType="article"
@@ -163,6 +183,16 @@ const blogJsonLd = faqJsonLd ? [articleJsonLd, faqJsonLd] : articleJsonLd;
         <Content />
       </div>
     </section>
+
+    <aside class="blog-service-cta" aria-label="サービスのご案内">
+      <p class="blog-service-cta-eyebrow">SANE DESIGN</p>
+      <p class="blog-service-cta-title">この記事の施策を、自社サイトに取り入れたい方へ</p>
+      <p class="blog-service-cta-text">{serviceCta.text}</p>
+      <div class="blog-service-cta-btns">
+        <a href={serviceCta.href} class="rn-btn rn-btn-primary blog-service-cta-btn">{serviceCta.label}</a>
+        <a href="/contact/" class="rn-btn rn-btn-ghost blog-service-cta-btn">無料で相談する</a>
+      </div>
+    </aside>
 
     {
       faqItems.length > 0 && (
@@ -263,6 +293,54 @@ const blogJsonLd = faqJsonLd ? [articleJsonLd, faqJsonLd] : articleJsonLd;
   }
   .blog-article-body {
     padding-bottom: 64px;
+  }
+  /* ── 記事直後のサービス導線 ── */
+  .blog-service-cta {
+    margin: 0 0 56px;
+    padding: 28px 28px 26px;
+    border: 1px solid #d6ecf8;
+    border-left: 4px solid #4FB4E8;
+    border-radius: 0 16px 16px 0;
+    background: #f5fbff;
+  }
+  .blog-service-cta-eyebrow {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    color: #4FB4E8;
+    margin-bottom: 6px;
+  }
+  .blog-service-cta-title {
+    font-family: "Noto Sans JP", sans-serif;
+    font-size: clamp(18px, 3vw, 22px);
+    font-weight: 800;
+    line-height: 1.5;
+    color: #1a2b3c;
+    margin-bottom: 10px;
+  }
+  .blog-service-cta-text {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #4a5568;
+    margin-bottom: 18px;
+  }
+  .blog-service-cta-btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .blog-service-cta-btn {
+    font-size: 14px !important;
+    padding: 12px 24px !important;
+  }
+  @media (max-width: 640px) {
+    .blog-service-cta {
+      padding: 22px 18px;
+    }
+    .blog-service-cta-btn {
+      width: 100%;
+      justify-content: center;
+    }
   }
   /* ── AEO用 FAQ ── */
   .blog-faq-section {

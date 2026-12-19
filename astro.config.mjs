@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import tailwind from '@astrojs/tailwind';
 import mdx from '@astrojs/mdx';
+import remarkInternalTrailingSlash from './src/lib/remark-internal-trailing-slash.mjs';
 
 // https://astro.build/config
 export default defineConfig({
@@ -12,6 +13,10 @@ export default defineConfig({
     routing: {
       prefixDefaultLocale: false,
     },
+  },
+  markdown: {
+    // 記事内の内部リンクを末尾スラッシュ付きの正規URLにそろえる
+    remarkPlugins: [remarkInternalTrailingSlash],
   },
   integrations: [
     mdx(),

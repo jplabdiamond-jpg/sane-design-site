@@ -1,6 +1,6 @@
 ---
-title: "SNSで採用する方法｜Instagram・TikTokを使った「ソーシャルリクルーティング」"
-description: "Instagram・TikTokを使ったソーシャルリクルーティングで採用する方法を解説します。"
+title: "SNS採用の始め方｜Instagram・TikTokで採用コンテンツを作るコツ"
+description: "SNSで採用する「ソーシャルリクルーティング」の進め方を解説。Instagramのアカウント設計と投稿コンテンツ、TikTokで伝わる採用動画の特徴と注意点、2つの使い分け、SNS採用を成功させる3つのポイントがわかります。"
 pubDate: "2026-11-17"
 category: "採用サイト・求人のためのWeb戦略"
 tags: ["SNS採用", "Instagram", "TikTok", "ソーシャルリクルーティング"]

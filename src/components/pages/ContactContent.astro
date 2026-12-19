@@ -75,7 +75,7 @@ const S = {
       tagWeb: '【WEB】', tagSeo: '【SEO】',
       consultPlan: 'まずは相談だけ', optNone: 'なし', totalTbd: '未定（ご相談）',
       webPlanFull: 'LP・WEBサイト制作プラン（基本料金 ¥30,000〜）', seoPlanFull: 'SEO対策プラン（基本料金 ¥15,000〜）',
-      maintPlanFull: '月額保守・更新代行（¥5,000/月）', maintPlanBasic: '月額保守・更新代行', psMaintUnit: '/月',
+      maintPlanFull: '月額保守・更新代行（¥5,000/月）', maintPlanBasic: '月額保守・更新代行', psMaintUnitWord: '月',
       pageAddWord: 'ページ追加 +', pUnit: 'P', articleAddWord: '追加記事 +', articleUnit: '記事',
       webPlanBasic: 'LP・WEBサイト制作プラン（基本）', seoPlanBasic: 'SEO対策プラン（基本）',
       pageAddShort: '　ページ追加 +', articleAddShort: '　追加記事 +',
@@ -147,7 +147,7 @@ const S = {
       tagWeb: '[WEB] ', tagSeo: '[SEO] ',
       consultPlan: 'Consultation only', optNone: 'None', totalTbd: 'TBD (to discuss)',
       webPlanFull: 'Landing Page / Website Plan (base ¥30,000~)', seoPlanFull: 'SEO Plan (base ¥15,000~)',
-      maintPlanFull: 'Monthly Maintenance (¥5,000/mo)', maintPlanBasic: 'Monthly Maintenance', psMaintUnit: '/mo',
+      maintPlanFull: 'Monthly Maintenance (¥5,000/mo)', maintPlanBasic: 'Monthly Maintenance', psMaintUnitWord: 'mo',
       pageAddWord: 'Add pages +', pUnit: 'P', articleAddWord: 'Add articles +', articleUnit: ' articles',
       webPlanBasic: 'Landing Page / Website Plan (base)', seoPlanBasic: 'SEO Plan (base)',
       pageAddShort: '  Add pages +', articleAddShort: '  Add articles +',
@@ -699,7 +699,7 @@ textarea.form-input{resize:vertical;line-height:1.8}
     if(maintOn)plans.push(L.maintPlanFull);
     document.getElementById('hiddenPlan').value=plans.join(' + ');
     document.getElementById('hiddenOptions').value=opts.length?opts.join(' / '):L.optNone;
-    var maintStr=maintOn?('¥'+fmt(MAINT_BASE)+L.psMaintUnit):'';
+    var maintStr=maintOn?('¥'+fmt(MAINT_BASE)+('\u002F'+L.psMaintUnitWord)):'';
     if(total>0)document.getElementById('hiddenTotal').value='¥'+fmt(total)+L.tilde+(maintOn?(' + '+maintStr):'');
     else document.getElementById('hiddenTotal').value=maintOn?maintStr:('¥'+fmt(total)+L.tilde);
   }
@@ -740,11 +740,11 @@ textarea.form-input{resize:vertical;line-height:1.8}
     }
     if(maintOn){
       if(webOn||seoOn){var sep2=document.createElement('div');sep2.style.cssText='height:1px;background:#e2e6ed;margin:10px 0;';list.appendChild(sep2);}
-      var hm=document.createElement('div');hm.className='sel-row';hm.innerHTML='<span class="sel-name" style="font-weight:700;color:#9b59b6">'+L.maintPlanBasic+'</span><span class="sel-price" style="color:#9b59b6">¥'+fmt(MAINT_BASE)+L.psMaintUnit+'</span>';list.appendChild(hm);
+      var hm=document.createElement('div');hm.className='sel-row';hm.innerHTML='<span class="sel-name" style="font-weight:700;color:#9b59b6">'+L.maintPlanBasic+'</span><span class="sel-price" style="color:#9b59b6">¥'+fmt(MAINT_BASE)+('\u002F'+L.psMaintUnitWord)+'</span>';list.appendChild(hm);
     }
     var totalHtml='<span style="color:var(--primary)">¥'+fmt(total)+L.tilde+'</span>';
-    if(maintOn&&total>0)totalHtml+='<span style="color:#9b59b6;margin-left:8px">+ ¥'+fmt(MAINT_BASE)+L.psMaintUnit+'</span>';
-    else if(maintOn&&total===0)totalHtml='<span style="color:#9b59b6">¥'+fmt(MAINT_BASE)+L.psMaintUnit+'</span>';
+    if(maintOn&&total>0)totalHtml+='<span style="color:#9b59b6;margin-left:8px">+ ¥'+fmt(MAINT_BASE)+('\u002F'+L.psMaintUnitWord)+'</span>';
+    else if(maintOn&&total===0)totalHtml='<span style="color:#9b59b6">¥'+fmt(MAINT_BASE)+('\u002F'+L.psMaintUnitWord)+'</span>';
     var tr=document.createElement('div');tr.className='sel-total';tr.innerHTML='<span>'+L.summaryTotal+'</span><span>'+totalHtml+'</span>';list.appendChild(tr);
   }
 

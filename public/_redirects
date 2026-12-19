@@ -7,3 +7,28 @@ https://sane-design-site.pages.dev/* https://sane-design.net/:splat 301!
 /blog/114-local-seo-strategy /blog/34-local-seo-strategy/ 301
 /blog/295-color-psychology-web/ /blog/115-color-psychology-web/ 301
 /blog/295-color-psychology-web /blog/115-color-psychology-web/ 301
+
+# 旧番号・誤番号の記事URL（Search Consoleの404）を同じテーマの記事へ301 2026-12-19
+/blog/313-google-jobs-structured/ /blog/312-google-jobs-structured/ 301
+/blog/313-google-jobs-structured /blog/312-google-jobs-structured/ 301
+/blog/244-chatbot-scenario/ /blog/243-chatbot-scenario/ 301
+/blog/244-chatbot-scenario /blog/243-chatbot-scenario/ 301
+/blog/243-lead-scoring/ /blog/242-lead-scoring/ 301
+/blog/243-lead-scoring /blog/242-lead-scoring/ 301
+/blog/247-paperless-office/ /blog/248-paperless-office/ 301
+/blog/247-paperless-office /blog/248-paperless-office/ 301
+/blog/246-online-scheduling/ /blog/247-online-scheduling/ 301
+/blog/246-online-scheduling /blog/247-online-scheduling/ 301
+/blog/242-marketing-automation-basics/ /blog/241-marketing-automation-basics/ 301
+/blog/242-marketing-automation-basics /blog/241-marketing-automation-basics/ 301
+/blog/245-google-workspace-business/ /blog/244-google-workspace-business/ 301
+/blog/245-google-workspace-business /blog/244-google-workspace-business/ 301
+/blog/235-image-license/ /blog/236-image-license/ 301
+/blog/235-image-license /blog/236-image-license/ 301
+/blog/196-competitor-content-analysis/ /blog/195-competitor-content-analysis/ 301
+/blog/196-competitor-content-analysis /blog/195-competitor-content-analysis/ 301
+
+# 途中で切れた /blog の断片URL（404）を記事一覧へ
+/b /blog/ 301
+/bl /blog/ 301
+/blo /blog/ 301
