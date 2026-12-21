@@ -28,6 +28,12 @@ https://sane-design-site.pages.dev/* https://sane-design.net/:splat 301!
 /blog/196-competitor-content-analysis/ /blog/195-competitor-content-analysis/ 301
 /blog/196-competitor-content-analysis /blog/195-competitor-content-analysis/ 301
 
+# 同じ内容の重複記事を統合（古いURL・内部リンクの多い方を残す） 2026-12-22
+/blog/197-email-marketing-basics/ /blog/196-email-marketing-basics/ 301
+/blog/197-email-marketing-basics /blog/196-email-marketing-basics/ 301
+/blog/246-zapier-automation/ /blog/245-zapier-automation/ 301
+/blog/246-zapier-automation /blog/245-zapier-automation/ 301
+
 # 途中で切れた /blog の断片URL（404）を記事一覧へ
 /b /blog/ 301
 /bl /blog/ 301
