@@ -1,9 +1,10 @@
 ---
-title: "GA4の初期設定を完全ガイド｜2027年版Googleアナリティクスの始め方"
-description: "GA4（Googleアナリティクス4）の初期設定を2027年版として完全ガイド。始め方をステップごとに解説します。"
+title: "GA4の初期設定ガイド｜アカウント作成から最初にやるべき4つの設定まで"
+description: "GA4（Googleアナリティクス4）の始め方を、アカウント・プロパティ作成、タグ設置、データ保持期間14か月への変更、内部トラフィック除外、Search Console連携までステップごとに解説します。"
 pubDate: "2026-11-19"
+updatedDate: "2026-12-22"
 category: "Webアクセス解析・データ活用マーケティング"
-tags: ["GA4", "初期設定", "Googleアナリティクス", "2027年"]
+tags: ["GA4", "初期設定", "Googleアナリティクス"]
 heroImage: '/assets/blog/316_ga4_basic_guide_metrics.webp'
 ---
 
