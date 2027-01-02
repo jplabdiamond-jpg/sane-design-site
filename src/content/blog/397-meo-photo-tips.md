@@ -2,7 +2,7 @@
 title: "Googleマップの写真で集客する方法｜店舗写真の撮り方と投稿のコツ"
 description: "Googleビジネスプロフィールに掲載する写真の撮り方と、効果的な投稿方法を解説します。"
 pubDate: "2026-12-27"
-heroImage: "/assets/blog/396_local_keyword_research.webp"
+heroImage: "/assets/blog/397_google_maps_store_photos.webp"
 tags: ["MEO", "ローカル集客", "Googleマップ"]
 ---
 
