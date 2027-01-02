@@ -2,7 +2,7 @@
 title: "ロゴ・名刺・色使いで統一感を出す方法｜ブランドアイデンティティの作り方"
 description: "ロゴ・名刺・Webサイトのデザインに統一感を持たせるブランドアイデンティティの作り方を解説します。"
 pubDate: "2027-01-01"
-heroImage: "/assets/blog/406_branding_basics_smb.webp"
+heroImage: "/assets/blog/407_ci_logo_color_font.webp"
 tags: ["ブランディング", "CI", "企業イメージ"]
 ---
 
