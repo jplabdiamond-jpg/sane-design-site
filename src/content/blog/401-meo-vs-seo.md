@@ -2,7 +2,7 @@
 title: "MEOとSEOの違いは？両方やるべき理由と優先順位を解説"
 description: "MEOとSEOの違いと、地域ビジネスが両方取り組むべき理由・優先順位を解説します。"
 pubDate: "2026-12-29"
-heroImage: ""
+heroImage: "/assets/blog/400_location_landing_pages.webp"
 tags: ["MEO", "ローカル集客", "Googleマップ"]
 ---
 
