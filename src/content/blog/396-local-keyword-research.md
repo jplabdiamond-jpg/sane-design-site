@@ -2,7 +2,7 @@
 title: "ローカルキーワードの見つけ方｜「地域名＋サービス」の攻略法"
 description: "地域ビジネスに効くローカルキーワードの見つけ方と、検索上位を狙う具体的な方法を解説します。"
 pubDate: "2026-12-27"
-heroImage: "/assets/blog/395_meo_google_review_strategy.webp"
+heroImage: "/assets/blog/396_local_keyword_research.webp"
 tags: ["MEO", "ローカル集客", "Googleマップ"]
 ---
 
