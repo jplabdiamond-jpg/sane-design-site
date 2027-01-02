@@ -2,7 +2,7 @@
 title: "Googleビジネスプロフィールの最適化｜情報を充実させて集客力アップ"
 description: "Googleビジネスプロフィールの各項目を最適化して、検索結果での表示力を高める方法を解説します。"
 pubDate: "2026-12-25"
-heroImage: ""
+heroImage: "/assets/blog/392_google_business_profile_optimization.webp"
 tags: ["MEO", "ローカル集客", "Googleマップ"]
 ---
 
