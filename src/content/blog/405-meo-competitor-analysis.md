@@ -2,7 +2,7 @@
 title: "MEOの競合分析方法｜近隣のライバル店に勝つための差別化戦略"
 description: "Googleマップ上の競合店舗を分析し、差別化して上位表示を狙うための戦略を解説します。"
 pubDate: "2026-12-31"
-heroImage: "/assets/blog/404_google_maps_negative_review_response.webp"
+heroImage: "/assets/blog/405_meo_competitor_analysis.webp"
 tags: ["MEO", "ローカル集客", "Googleマップ"]
 ---
 
