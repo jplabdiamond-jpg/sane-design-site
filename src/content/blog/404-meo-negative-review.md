@@ -2,7 +2,7 @@
 title: "Googleマップの低評価レビューへの対処法｜返信テンプレートと改善策"
 description: "Googleマップで低評価レビューを受けたときの返信方法と、評価を改善するための施策を解説します。"
 pubDate: "2026-12-31"
-heroImage: ""
+heroImage: "/assets/blog/403_local_link_building.webp"
 tags: ["MEO", "ローカル集客", "Googleマップ"]
 ---
 
