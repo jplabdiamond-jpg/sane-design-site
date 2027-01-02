@@ -2,7 +2,7 @@
 title: "MEOに効く口コミ戦略｜Googleレビューを自然に増やす方法"
 description: "Googleマップでの順位に影響する口コミを自然に増やすための戦略と声かけの方法を解説します。"
 pubDate: "2026-12-26"
-heroImage: "/assets/blog/394_local_seo_citation_nap_consistency.webp"
+heroImage: "/assets/blog/395_meo_google_review_strategy.webp"
 tags: ["MEO", "ローカル集客", "Googleマップ"]
 ---
 
