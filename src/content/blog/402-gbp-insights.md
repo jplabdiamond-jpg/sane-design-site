@@ -2,7 +2,7 @@
 title: "Googleビジネスプロフィールのインサイト分析｜データから集客を改善する方法"
 description: "Googleビジネスプロフィールのインサイトデータの見方と、集客改善に活かす方法を解説します。"
 pubDate: "2026-12-30"
-heroImage: ""
+heroImage: "/assets/blog/401_meo_vs_seo_priorities.webp"
 tags: ["MEO", "ローカル集客", "Googleマップ"]
 ---
 
