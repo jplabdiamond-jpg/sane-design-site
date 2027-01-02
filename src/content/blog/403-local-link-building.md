@@ -2,7 +2,7 @@
 title: "ローカルリンクビルディングとは？地域の被リンクを獲得する方法"
 description: "地域メディアや商工会議所からの被リンクを獲得して、ローカルSEOを強化する方法を解説します。"
 pubDate: "2026-12-30"
-heroImage: "/assets/blog/402_google_business_profile_insights.webp"
+heroImage: "/assets/blog/403_local_link_building.webp"
 tags: ["MEO", "ローカル集客", "Googleマップ"]
 ---
 
