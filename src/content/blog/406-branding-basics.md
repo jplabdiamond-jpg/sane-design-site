@@ -2,7 +2,7 @@
 title: "ブランディングとは？中小企業でもできるブランド作りの基本"
 description: "ブランディングの基本概念と、中小企業や個人事業主でも実践できるブランド構築の方法を解説します。"
 pubDate: "2027-01-01"
-heroImage: "/assets/blog/405_meo_competitor_analysis.webp"
+heroImage: "/assets/blog/406_branding_basics_smb.webp"
 tags: ["ブランディング", "CI", "企業イメージ"]
 ---
 
