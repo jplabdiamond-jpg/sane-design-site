@@ -2,7 +2,7 @@
 title: "Googleマップの「質問と回答」機能を活用する方法｜先回りで情報提供"
 description: "GoogleビジネスプロフィールのQ&A機能を活用して、見込み客の疑問に先回りで回答する方法を解説。"
 pubDate: "2026-12-28"
-heroImage: ""
+heroImage: "/assets/blog/398_multi_location_meo_management.webp"
 tags: ["MEO", "ローカル集客", "Googleマップ"]
 ---
 
