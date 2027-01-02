@@ -2,7 +2,7 @@
 title: "複数店舗のMEO対策｜チェーン店・多店舗ビジネスのGoogleマップ管理"
 description: "複数店舗を運営するビジネスのGoogleビジネスプロフィール管理とMEO対策を解説します。"
 pubDate: "2026-12-28"
-heroImage: "/assets/blog/397_google_maps_store_photos.webp"
+heroImage: "/assets/blog/398_multi_location_meo_management.webp"
 tags: ["MEO", "ローカル集客", "Googleマップ"]
 ---
 
