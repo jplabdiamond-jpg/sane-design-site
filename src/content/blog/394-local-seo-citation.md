@@ -2,7 +2,7 @@
 title: "ローカルSEOに必要なサイテーション（NAP情報）の統一方法"
 description: "店名・住所・電話番号（NAP情報）をWeb上で統一してローカルSEO効果を高める方法を解説します。"
 pubDate: "2026-12-26"
-heroImage: "/assets/blog/393_google_business_profile_posts.webp"
+heroImage: "/assets/blog/394_local_seo_citation_nap_consistency.webp"
 tags: ["MEO", "ローカル集客", "Googleマップ"]
 ---
 
