@@ -2,7 +2,7 @@
 title: "ブランドカラーの選び方｜色が与える印象と業種別おすすめカラー"
 description: "ブランドカラーが顧客に与える印象と、業種に合った色の選び方を心理学の視点から解説します。"
 pubDate: "2027-01-02"
-heroImage: "/assets/blog/408_brand_storytelling.webp"
+heroImage: "/assets/blog/409_tone_manner_consistency.webp"
 tags: ["ブランディング", "CI", "企業イメージ"]
 ---
 
