@@ -2,7 +2,7 @@
 title: "地域別ランディングページの作り方｜エリアごとにSEOを強化する方法"
 description: "対応エリアごとにランディングページを作成し、ローカルSEOを強化する方法を解説します。"
 pubDate: "2026-12-29"
-heroImage: "/assets/blog/399_google_maps_questions_answers.webp"
+heroImage: "/assets/blog/400_location_landing_pages.webp"
 tags: ["MEO", "ローカル集客", "Googleマップ"]
 ---
 
