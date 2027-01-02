@@ -2,7 +2,7 @@
 title: "ブランドストーリーの作り方｜「なぜこの事業をしているのか」を言語化する"
 description: "事業の想いや背景を「ブランドストーリー」として言語化し、共感を生む方法を解説します。"
 pubDate: "2027-01-02"
-heroImage: "/assets/blog/407_ci_logo_color_font.webp"
+heroImage: "/assets/blog/408_brand_storytelling.webp"
 tags: ["ブランディング", "CI", "企業イメージ"]
 ---
 
