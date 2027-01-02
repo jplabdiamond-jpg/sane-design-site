@@ -2,7 +2,7 @@
 title: "Googleビジネスプロフィールの投稿機能を活用する方法｜最新情報で集客"
 description: "Googleビジネスプロフィールの投稿機能を使ってイベント・キャンペーンを発信する方法を解説します。"
 pubDate: "2026-12-25"
-heroImage: "/assets/blog/392_google_business_profile_optimization.webp"
+heroImage: "/assets/blog/393_google_business_profile_posts.webp"
 tags: ["MEO", "ローカル集客", "Googleマップ"]
 ---
 
